@@ -269,7 +269,7 @@ friends:
     - name: A Donut Hole
       author: Alex zzZ
       picture: alex.jpg
-      link: https://t.me/adonuthole
+      link: https://bake.d0nuts.im/adonuthole/
       bio:
     - name: 色魔是色魔
       author: Semesse
@@ -346,16 +346,6 @@ friends:
       picture: damaoooo.png
       link: https://damaoooo.github.io/
       bio:
-    - name: Anitya‘s BLOG
-      author: 无常 Anitya
-      picture: anitya.jpg
-      link: https://anitya.fun/
-      bio: 交友原则：热爱生活。
-    - name: DoubleCat's Blog
-      author: DoubleCat
-      picture: doublecat.jpg
-      link: https://blog.doublecat.top
-      bio: 前尘隔海 古屋不再 听听那冷雨
 deceased_friends:
   - name: 废文池
     author: 椎名晴樹
@@ -367,4 +357,14 @@ deceased_friends:
     picture: evi0s.jpg
     link: https://evi0s.com/
     bio: path of heart & passion for code
+  - name: Anitya‘s BLOG
+    author: 无常 Anitya
+    picture: anitya.jpg
+    link: https://anitya.fun/
+    bio: 交友原则：热爱生活。
+  - name: DoubleCat's Blog
+    author: DoubleCat
+    picture: doublecat.jpg
+    link: https://blog.doublecat.top
+    bio: 前尘隔海 古屋不再 听听那冷雨
 
